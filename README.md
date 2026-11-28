@@ -5,6 +5,8 @@
 
 # Armbian Linux Build Framework
 
+This build framework is for emasy1u.
+
 ## Purpose of This Repository
 
 The **Armbian Linux build framework** builds customizable OS images based on **Debian** or **Ubuntu** for **single-board computers (SBCs)** and other embedded devices. It assembles the kernel, bootloader, firmware, device trees and root filesystem into a reproducible image, with per-board and per-family configuration.
